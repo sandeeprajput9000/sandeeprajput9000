@@ -63,9 +63,40 @@ I enjoy building scalable, real-world applications and exploring technologies ac
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
 </p>
 
+
+
+---
+## 📌 Featured Projects
+
+
+### 🤖 [WebIntentOS – ResolveAI](https://github.com/sandeeprajput9000/WebIntentOS)
+
+AI-powered IT helpdesk with intent-based commands and workflow automation.
+
+- 🛠 React, TypeScript, Node.js, Express, MongoDB
+- ⚡ Intelligent ticket management and workflow execution
+- 🧠 OpenAI-powered command processing
+
 ---
 
-## 📌 Featured Projects
+### 📄 [Document Q&A Agent](https://github.com/sandeeprajput9000/Document-Q-A-Agent)
+
+AI-powered document question-answering project.
+
+- 🛠 Python
+- 🤖 Document-based question answering
+
+---
+
+### 🩺 [Pneumonia Detection & Diagnosis Assistant](https://github.com/sandeeprajput9000/Pneumonia-Detection-Diagnosis-Assistant)
+
+AI-powered pneumonia detection using chest X-ray images.
+
+- 🛠 Python, TensorFlow, Keras, MobileNetV2, Flask, React
+- 🤖 95%+ accuracy reported in project evaluation
+- 📊 Grad-CAM heatmaps, confidence scoring and PDF reports
+
+---
 
 ### 🏡 [ApnaStay](https://github.com/sandeeprajput9000/ApnaStay)
 
@@ -87,39 +118,11 @@ Real-time campus communication platform with messaging and media sharing.
 
 ---
 
-### 🩺 [Pneumonia Detection & Diagnosis Assistant](https://github.com/sandeeprajput9000/Pneumonia-Detection-Diagnosis-Assistant)
-
-AI-powered pneumonia detection using chest X-ray images.
-
-- 🛠 Python, TensorFlow, Keras, MobileNetV2, Flask, React
-- 🤖 95%+ accuracy reported in project evaluation
-- 📊 Grad-CAM heatmaps, confidence scoring and PDF reports
-
----
-
-### 🤖 [WebIntentOS – ResolveAI](https://github.com/sandeeprajput9000/WebIntentOS)
-
-AI-powered IT helpdesk with intent-based commands and workflow automation.
-
-- 🛠 React, TypeScript, Node.js, Express, MongoDB
-- ⚡ Intelligent ticket management and workflow execution
-- 🧠 OpenAI-powered command processing
-
----
-
-### 📄 [Document Q&A Agent](https://github.com/sandeeprajput9000/Document-Q-A-Agent)
-
-AI-powered document question-answering project.
-
-- 🛠 Python
-- 🤖 Document-based question answering
-
----
 
 ## 🏆 Achievements
 
 - 🥇 Secured **AIR 828 in NIMCET 2024**.
-- 🧠 Solved **550+ problems on LeetCode**.
+- 🧠 Solved **600+ problems on LeetCode**.
 - ⭐ Achieved **LeetCode Global Rank 1347** in Weekly Contest 509.
 - 🏅 Solved **400+ problems on GeeksforGeeks**.
 - 💻 Achieved **2-Star rating on CodeChef**.
@@ -131,7 +134,7 @@ AI-powered document question-answering project.
 ## 📌 Roles & Contributions
 
 - 💻 Software Development Intern at SkillInfyTech IT Solutions.
-- 🚀 Developed real-time chat, hotel booking and task management applications.
+- 🚀 Developed real-time chat, hotel booking and Document Q&A Agent.
 - 🌱 Interested in open-source development and collaborative engineering.
 
 ---
@@ -179,6 +182,10 @@ AI-powered document question-answering project.
 
 <a href="https://www.geeksforgeeks.org/profile/sandeeprajput9328?tab=activity">
 <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-green?style=for-the-badge&logo=geeksforgeeks"/>
+</a>
+
+<a href="https://codolio.com/profile/SandeepRajput">
+<img src="https://img.shields.io/badge/Codolio-Coding%20Portfolio-purple?style=for-the-badge"/>
 </a>
 </p>
 
